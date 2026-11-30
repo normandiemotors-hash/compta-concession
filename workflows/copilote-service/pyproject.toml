@@ -1,0 +1,9 @@
+[project]
+name = "copilote-service-worker"
+version = "0.1.0"
+description = "Copilote service PRNA (Mehdi CAUVIN) : brief matinal + relance hebdo, 100 % lecture seule via Microsoft Graph (client credentials)."
+requires-python = ">=3.12"
+dependencies = [
+    "mistralai-workflows>=3.10",
+    "httpx>=0.27",
+]
